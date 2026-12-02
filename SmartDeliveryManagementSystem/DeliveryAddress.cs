@@ -4,7 +4,7 @@ using System.Text;
 
 namespace SmartDeliveryManagementSystem
 {
-    //Part 02 : Practical
+    //Part 02 : Practical===================================================================================================================================
     //1. Create a DeliveryAddress struct=======================================================================================
     public struct DeliveryAddress
     {
