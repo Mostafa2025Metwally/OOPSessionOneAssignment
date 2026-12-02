@@ -5,7 +5,7 @@ using System.Text;
 namespace SmartDeliveryManagementSystem
 {
 
-    //Part 02 : Practical
+     //Part 02 : Practical===================================================================================================================================
 
     //2.Ceate a Shipment struct 
     public struct Shipment
